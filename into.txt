@@ -1,1 +1,4 @@
-Hey, I am Arya.I am IT engineer passionate about the web devlopment & backend technologies like node.js , React.
+Hey, I am Arya.
+I am IT engineer .
+Passionate about the web devlopment & backend technologies like node.js , React.
+
